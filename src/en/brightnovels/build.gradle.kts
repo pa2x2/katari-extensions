@@ -11,8 +11,8 @@ configureSharedExtensionModule(project)
 
 android {
     defaultConfig {
-        versionCode = 2
-        versionName = "3.0.0"
+        versionCode = 3
+        versionName = "4.0.0"
         applicationId = "eu.kanade.tachiyomi.extension.en.brightnovels"
 
         manifestPlaceholders += mapOf(

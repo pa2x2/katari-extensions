@@ -1,12 +1,12 @@
 package eu.kanade.tachiyomi.extension.en.novelbuddy
 
+import app.katari.book.api.BookCatalogCoverage
+import app.katari.book.api.BookContentDescriptor
+import app.katari.book.api.BookResourceAvailability
 import eu.kanade.tachiyomi.source.entry.BookResourceCatalog
 import eu.kanade.tachiyomi.source.entry.BookResourceLocation
 import eu.kanade.tachiyomi.source.entry.BookSourceResource
 import eu.kanade.tachiyomi.source.entry.EntryMedia
-import mihon.book.api.BookCatalogCoverage
-import mihon.book.api.BookContentDescriptor
-import mihon.book.api.BookResourceAvailability
 
 internal fun NovelBuddyChapterContent.toBookMedia(
     chapterUrl: String,

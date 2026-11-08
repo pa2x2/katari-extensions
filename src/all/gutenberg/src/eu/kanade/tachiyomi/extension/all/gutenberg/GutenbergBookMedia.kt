@@ -1,9 +1,9 @@
 package eu.kanade.tachiyomi.extension.all.gutenberg
 
+import app.katari.book.api.BookCatalogCoverage
+import app.katari.book.api.BookContentDescriptor
+import app.katari.book.api.BookResourceAvailability
 import eu.kanade.tachiyomi.source.entry.*
-import mihon.book.api.BookCatalogCoverage
-import mihon.book.api.BookContentDescriptor
-import mihon.book.api.BookResourceAvailability
 import org.jsoup.nodes.Document
 
 internal fun GutenbergBook.readableFormat(preference: String): GutenbergFormat {

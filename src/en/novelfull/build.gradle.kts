@@ -10,8 +10,8 @@ configureSharedExtensionModule(project)
 
 android {
     defaultConfig {
-        versionCode = 9
-        versionName = "3.0.0"
+        versionCode = 10
+        versionName = "4.0.0"
         applicationId = "eu.kanade.tachiyomi.extension.en.novelfull"
 
         manifestPlaceholders += mapOf(
