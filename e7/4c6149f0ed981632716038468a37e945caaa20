@@ -1,0 +1,33 @@
+src/en/novelbuddy/build.gradle.kts
+  s_9df06369e99e16::t_2e0a69d078d63d 14-15
+src/en/novelfull/build.gradle.kts
+  s_9df06369e99e16::t_dd05b6f5ea5b11 13-14
+src/all/rezka/build.gradle.kts
+  s_9df06369e99e16::t_f46194015aa87b 14-15
+src/en/hianime/build.gradle.kts
+  s_9df06369e99e16::t_e3a73bbee38ba2 13-14
+gradle.properties
+  s_9df06369e99e16::t_045aa09c26647e 4
+src/all/gutenberg/build.gradle.kts
+  s_9df06369e99e16::t_f73ccaabf658e6 12-13
+src/en/brightnovels/build.gradle.kts
+  s_9df06369e99e16::t_06699acf5691e4 14-15
+src/en/readnovelfull/build.gradle.kts
+  s_9df06369e99e16::t_4f8ee0b2c9c9ab 14-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e74c6149f0ed981632716038468a37e945caaa20",
+  "prompts": {},
+  "sessions": {
+    "s_9df06369e99e16": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fbaa6a94-7e50-4543-96d2-89f9dfd962f5",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Pa2 <pa2x2@email.com>"
+    }
+  }
+}
