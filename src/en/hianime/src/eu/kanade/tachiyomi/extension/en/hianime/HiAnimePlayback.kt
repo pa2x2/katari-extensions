@@ -54,10 +54,18 @@ internal class HiAnimePlaybackResolver(
         val server = servers(watchUrl).firstOrNull { it.streamKey() == stream.key }
             ?: error("HiAnime no longer lists this server")
         val extracted = extractor.extract(server, watchUrl.toString())
-        return stream.copy(
+        return VideoStream(
             request = VideoRequest(extracted.streamUrl, extracted.headers),
+            label = stream.label,
+            type = stream.type,
+            mimeType = stream.mimeType,
+            key = stream.key,
+            height = stream.height,
+            bitrate = stream.bitrate,
             subtitles = extracted.subtitles,
+            audioTracks = stream.audioTracks,
             markers = extracted.markers,
+            mpvOptions = stream.mpvOptions,
         )
     }
 

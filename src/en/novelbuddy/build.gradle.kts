@@ -11,8 +11,8 @@ configureSharedExtensionModule(project)
 
 android {
     defaultConfig {
-        versionCode = 12
-        versionName = "4.0.0"
+        versionCode = 13
+        versionName = "5.0.0"
         applicationId = "eu.kanade.tachiyomi.extension.en.novelbuddy"
 
         manifestPlaceholders += mapOf(
