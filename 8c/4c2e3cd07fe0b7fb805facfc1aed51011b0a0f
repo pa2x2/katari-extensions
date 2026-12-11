@@ -1,0 +1,23 @@
+NOTICE
+  s_2d6ac1cd3e8b95::t_f8d0e773f8a340 8-9
+scripts/build_repo.py
+  s_2d6ac1cd3e8b95::t_04dcf5bb06992b 17,321-322,329,404
+scripts/changed_modules.py
+  s_2d6ac1cd3e8b95::t_36761a1bc51d39 18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8c4c2e3cd07fe0b7fb805facfc1aed51011b0a0f",
+  "prompts": {},
+  "sessions": {
+    "s_2d6ac1cd3e8b95": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3cb238d7-4e9f-47ac-a374-d46abc2d3ad7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Pa2 <pa2x2@email.com>"
+    }
+  }
+}
