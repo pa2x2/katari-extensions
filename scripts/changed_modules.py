@@ -15,6 +15,7 @@ GLOBAL_FILES = {
     "gradle.properties",
     "settings.gradle.kts",
     "repo-config.json",
+    "repo-icon.png",
 }
 
 

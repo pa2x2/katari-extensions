@@ -14,6 +14,7 @@ from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "repo-config.json"
+REPO_ICON_PATH = ROOT / "repo-icon.png"
 DEFAULT_BUILD_DIR = ROOT / "build" / "repo"
 MODULE_METADATA_GLOB = "src/*/*/repo-metadata.json"
 SUPPORTED_ENTRY_TYPES = {"MANGA", "ANIME", "BOOK"}
@@ -317,13 +318,15 @@ def copy_icon(module_path: Path, icon_dir: Path, package_name: str) -> None:
     shutil.copy2(source, icon_dir / f"{package_name}.png")
 
 
-def write_index(config: dict, output_dir: Path, signing_key: str, items: list[dict]) -> None:
+def write_index(config: dict, output_dir: Path, base_url: str, signing_key: str, items: list[dict]) -> None:
+    shutil.copy2(REPO_ICON_PATH, output_dir / REPO_ICON_PATH.name)
     meta = config["meta"]
     store = {
         "name": meta["name"],
         "badgeLabel": meta.get("shortName") or meta["name"],
         "signingKey": signing_key,
         "contact": {"website": meta["website"]},
+        "iconUrl": f"{base_url}/{REPO_ICON_PATH.name}",
         "extensionList": {"extensions": sorted(items, key=lambda item: item["packageName"])},
     }
     with (output_dir / "index.json").open("w", encoding="utf-8") as file:
@@ -398,7 +401,7 @@ def build_repository(args: argparse.Namespace) -> None:
 
     if not fingerprint:
         raise SystemExit("Cannot publish an empty repository without an established signing fingerprint")
-    write_index(config, output_dir, fingerprint, items)
+    write_index(config, output_dir, artifact_base_url, fingerprint, items)
 
 
 def parse_args() -> argparse.Namespace:
